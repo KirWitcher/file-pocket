@@ -1,0 +1,9 @@
+.gradle/
+.android/
+build/
+app/build/
+local.properties
+tests/out/
+tests/*.log
+*.apk
+.codex-attachments/
